@@ -1,0 +1,5 @@
+# cat=basic//10; type=options[Klassisch – immer im vollen Backend-Formular bearbeiten=classic,Quick Editing – immer im seitlichen Kontext-Panel bearbeiten=quick,Benutzer entscheiden selbst (TYPO3-Standard)=user]; label=Bearbeitungsmodus im Layout-Modul: Bei «Klassisch» und «Quick Editing» wird die Einstellung für alle Backend-Benutzer erzwungen und ist in den Benutzereinstellungen nicht mehr änderbar.
+mode = classic
+
+# cat=advanced//10; type=boolean; label=Administratoren ausnehmen: Administratoren behalten ihre eigene Einstellung aus den Benutzereinstellungen.
+excludeAdmins = 0
